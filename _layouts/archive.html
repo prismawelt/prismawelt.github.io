@@ -37,13 +37,11 @@ layout: default
   <ul class="archive-list" data-archive-list>
     {% assign docs = site.pages | where: 'article', true | where: 'section', page.collection_name | where: 'lang', page.lang | sort: 'date' | reverse %}
     {% for doc in docs %}
-    {% capture body_text %}{{ doc.content | markdownify | strip_html | strip_newlines | replace: '  ', ' ' | replace: '  ', ' ' }}{% endcapture %}
     <li class="archive-row"
         data-type="{{ doc.type | escape }}"
         data-title="{{ doc.title | escape }}"
         data-series="{{ doc.series | escape }}"
-        data-date="{{ doc.date | date: '%Y-%m-%d' }}"
-        data-body="{{ body_text | escape }}">
+        data-date="{{ doc.date | date: '%Y-%m-%d' }}">
       <a href="{{ doc.url | relative_url }}">
         <div class="title">{{ doc.title }}</div>
         <div class="series">{{ doc.series }}</div>
@@ -53,4 +51,12 @@ layout: default
     </li>
     {% endfor %}
   </ul>
+  <script type="application/json" data-archive-bodies>
+    [
+    {% for doc in docs %}
+    {% capture body_text %}{{ doc.content | markdownify | strip_html | strip_newlines | replace: '  ', ' ' | replace: '  ', ' ' }}{% endcapture %}
+    {{ body_text | jsonify | replace: '<', '\u003c' }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+    ]
+  </script>
 </div>

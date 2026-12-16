@@ -37,6 +37,9 @@ function initArchive(root){
   const list = root.querySelector('[data-archive-list]');
   if(!list) return;
   const rows = Array.from(list.querySelectorAll('.archive-row'));
+  // The snapshot keeps source order even when the displayed list is sorted.
+  const searchData = root.querySelector('[data-archive-bodies]');
+  const bodies = searchData ? JSON.parse(searchData.textContent) : [];
   const filterButtons = Array.from(root.querySelectorAll('[data-filter-group] [data-filter]'));
   const sortButtons = Array.from(root.querySelectorAll('.archive-index [data-sort]'));
   const searchInput = root.querySelector('[data-search-input]');
@@ -53,13 +56,13 @@ function initArchive(root){
     return node ? node.textContent.trim() : '';
   }
 
-  function haystack(row){
+  function haystack(row, index){
     return [
       row.dataset.title || text(row,'.title'),
       row.dataset.series || text(row,'.series'),
       row.dataset.type || text(row,'.type'),
       row.dataset.date || text(row,'.date'),
-      row.dataset.body || ''
+      bodies[index] ?? row.dataset.body ?? ''
     ].join(' ').toLowerCase();
   }
 
@@ -73,9 +76,9 @@ function initArchive(root){
   }
 
   function apply(){
-    let visible = rows.filter(row => {
+    let visible = rows.filter((row, index) => {
       const matchesFilter = filter === 'all' || (row.dataset.type || '').toLowerCase() === filter.toLowerCase();
-      const matchesQuery = !query || haystack(row).includes(query);
+      const matchesQuery = !query || haystack(row, index).includes(query);
       return matchesFilter && matchesQuery;
     });
 

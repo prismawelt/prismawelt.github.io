@@ -7,3 +7,5 @@ User-agent: *
 Allow: /
 
 Sitemap: {{ "/sitemap.xml" | absolute_url }}
+{% for language in site.languages %}Sitemap: {{ "/" | append: language | append: "/feed.xml" | absolute_url }}
+{% endfor %}
