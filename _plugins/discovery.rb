@@ -2,6 +2,7 @@
 require "cgi"
 require "json"
 require "kramdown"
+require "kramdown-parser-gfm"
 require "open3"
 require "time"
 
@@ -38,6 +39,7 @@ module Prismawelt
       @base = site.config.fetch("url").sub(%r{/$}, "") + site.config.fetch("baseurl", "")
       @descriptions = site.data.fetch("descriptions", {})
       pages = site.pages.select { |page| %w[ko en ja].include?(page.data["lang"]) }
+      @pages_by_url = pages.to_h { |page| [page.url, page] }
       @articles = pages.select { |page| page.data["article"] }.group_by do |page|
         [page.data["lang"], page.data["section"]]
       end
@@ -64,35 +66,79 @@ module Prismawelt
       nil
     end
 
+    # Derive image URLs from the same Markdown that supplies the visible figures.
+    def article_images(markdown)
+      images = []
+      visit = lambda do |node|
+        if node.type == :img && node.attr["src"].to_s.start_with?("/assets/")
+          images << node.attr
+        end
+        node.children.each { |child| visit.call(child) }
+      end
+      visit.call(markdown.root)
+      images.uniq { |image| image["src"] }
+    end
+
+    def article_excerpt(markdown)
+      # Skip embedded video URLs and translation notices when no summary was supplied.
+      markdown.to_html.scan(%r{<p(?: [^>]*)?>(.*?)</p>}m).each do |(paragraph)|
+        next if paragraph.include?("data-nosnippet")
+        text = CGI.unescapeHTML(paragraph.gsub(/<[^>]*>/, "")).gsub(/\s+/, " ").strip
+        next if text.length < 20 || text.match?(%r{\Ahttps?://\S+\z})
+        next if text.start_with?("The original text is in Korean,", "原文は韓国語であり、")
+
+        return text if text.length <= 160
+        return text[0, 157].sub(/\s+[a-zA-Z]+\z/, "").rstrip + "…"
+      end
+      nil
+    end
+
+    def breadcrumbs(page, canonical)
+      parent = @pages_by_url.fetch(page.data.fetch("parent_permalink"))
+      pages = [
+        ["prismawelt", absolute("/#{page.data.fetch('lang')}/")],
+        [parent.data.fetch("title"), absolute(parent.url)],
+        [page.data.fetch("title"), canonical]
+      ]
+      {
+        "@type" => "BreadcrumbList", "@id" => canonical + "#breadcrumbs",
+        "itemListElement" => pages.map.with_index(1) do |(name, url), position|
+          { "@type" => "ListItem", "position" => position, "name" => name, "item" => url }
+        end
+      }
+    end
+
     def decorate(page)
       language = page.data.fetch("lang")
       canonical_path = page.data["redirect_to"] || page.url
       canonical = absolute(canonical_path)
-      description = @descriptions[canonical_path] || page.data["intro"] ||
-                    @site.config.fetch("descriptions").fetch(language)
+      description = page.data["description"] || @descriptions[canonical_path] || page.data["intro"]
+      if page.data["article"]
+        markdown = Kramdown::Document.new(page.content, input: "GFM")
+        description ||= article_excerpt(markdown)
+        images = article_images(markdown)
+        page.data["sitemap_images"] = images.map { |attrs| absolute(attrs.fetch("src")) }
+        cover = images.find { |attrs| attrs["src"] == page.data["cover_image"] } || images.first
+      end
+      description ||= @site.config.fetch("descriptions").fetch(language)
       headline = page.data["title"]
       home = page.data["layout"] == "home"
-      title = home || headline == "HOME" ? "Iheon Kim (김이헌) — prismawelt" :
-              "#{headline} — prismawelt"
+      default_title = home || headline == "HOME" ? "Iheon Kim (김이헌)" : headline
+      title = page.data["search_title"] || "#{default_title} — prismawelt"
       modified = last_modified(page)
-      images = {
-        "/ko/nichijou/mono/" => "/assets/files/mono/mono1.png",
-        "/ko/nichijou/koikaze_ed/" => "/assets/files/koikaze_ed/koikaze_ed1.png",
-        "/ko/nichijou/onimai/" => "/assets/files/onimai/onimai3.jpg"
-      }
-      image = images[page.data["lang_ko"]]
       page.data.merge!(
         "canonical_url" => canonical,
         "seo_title" => title,
         "seo_description" => description,
         "seo_locale" => { "ko" => "ko_KR", "en" => "en_US", "ja" => "ja_JP" }.fetch(language),
-        "seo_image" => image && absolute(image),
+        "seo_image" => cover && absolute(cover.fetch("src")),
+        "seo_image_alt" => cover && cover["alt"],
         "last_modified_at" => modified
       )
 
       person = {
         "@type" => "Person", "@id" => absolute("/#author"),
-        "name" => "Iheon Kim", "alternateName" => ["김이헌", "金 利憲", "prismawelt"],
+        "name" => "Iheon Kim", "alternateName" => ["김이헌", "金 利憲", "キム・イホン", "prismawelt"],
         "url" => absolute("/ko/"),
         "affiliation" => { "@type" => "CollegeOrUniversity", "name" => "POSTECH" },
         "sameAs" => ["https://github.com/prismawelt", "https://blog.naver.com/prismawelt"]
@@ -136,7 +182,10 @@ module Prismawelt
         }
         article["datePublished"] = page.data["date"].to_s[0, 10] if page.data["date"]
         article["dateModified"] = modified if modified
-        article["image"] = [absolute(image)] if image
+        article["image"] = [page.data["seo_image"]] if cover
+        trail = breadcrumbs(page, canonical)
+        webpage["breadcrumb"] = { "@id" => trail["@id"] }
+        graph << trail
         original = absolute(page.data.fetch("lang_ko"))
         if language == "ko"
           article["workTranslation"] = %w[en ja].map do |lang|

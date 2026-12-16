@@ -4,6 +4,7 @@ article: true
 lang: ko
 section: physics
 title: 학사논문
+search_title: "Analytic Thermal Bootstrap — 김이헌의 POSTECH 학사논문"
 series: THESIS
 type: NOTE
 date: '2026-01-09'

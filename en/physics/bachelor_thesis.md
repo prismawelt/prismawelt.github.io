@@ -4,6 +4,7 @@ article: true
 lang: en
 section: physics
 title: Bachelor's thesis
+search_title: "Analytic Thermal Bootstrap — Iheon Kim, POSTECH"
 series: THESIS
 type: NOTE
 date: '2026-01-09'

@@ -3,6 +3,7 @@ layout: archive
 lang: ja
 section: nichijou
 title: 日常
+search_title: "日常 ― キム・イホンのアニメーション批評とエッセイ"
 cjk_title: true
 collection_name: nichijou
 filter_types:

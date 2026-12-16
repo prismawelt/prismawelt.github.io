@@ -4,6 +4,7 @@ article: true
 lang: ja
 section: nichijou
 title: 語りえないものたちについて ~ 『論考』6.522のひとつの可能な解釈 ~
+search_title: "語りえないものたちについて ― ウィトゲンシュタイン『論理哲学論考』6.522"
 series: 断想
 type: ESSAY
 date: '2024-09-15'
@@ -14,7 +15,7 @@ parent_permalink: /ja/nichijou/
 permalink: /ja/nichijou/unspeakable/
 ---
 
-原文は韓国語であり、本翻訳はChatGPTによるものです。
+<span data-nosnippet="">原文は韓国語であり、本翻訳はChatGPTによるものです。</span>
 
 > 6.522 たしかに、言葉に表せないものがある。それはおのずから示される。それが神秘的なものなのである。
 

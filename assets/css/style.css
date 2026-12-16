@@ -707,6 +707,10 @@ video{
   color:var(--fg);
 }
 
+.detail-body img[width][height]{
+  height:auto;
+}
+
 .detail-body p{
   margin:0 0 1.05em 0;
   text-indent:var(--indent);

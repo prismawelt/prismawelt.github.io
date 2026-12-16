@@ -4,6 +4,7 @@ article: true
 lang: en
 section: nichijou
 title: On Things That Cannot Be Said ~ One Possible Interpretation of Tractatus 6.522 ~
+search_title: "On Things That Cannot Be Said — Wittgenstein’s Tractatus 6.522"
 series: Fragmentary Thoughts
 type: ESSAY
 date: '2024-09-15'
@@ -14,7 +15,7 @@ parent_permalink: /en/nichijou/
 permalink: /en/nichijou/unspeakable/
 ---
 
-The original text is in Korean, and this translation was produced by ChatGPT.
+<span data-nosnippet="">The original text is in Korean, and this translation was produced by ChatGPT.</span>
 
 > 6.522 There is indeed that which cannot be put into words. It shows itself; it is the mystical.
 

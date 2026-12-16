@@ -4,6 +4,7 @@ article: true
 lang: ko
 section: nichijou
 title: 말해질 수 없는 것들에 대해서 ~ 『논고』 6.522에 대한 가능한 하나의 해석 ~
+search_title: "말해질 수 없는 것들에 대해서 — 비트겐슈타인 『논리철학논고』 6.522"
 series: 단상
 type: ESSAY
 date: '2024-09-15'

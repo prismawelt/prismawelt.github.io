@@ -4,6 +4,7 @@ article: true
 lang: ja
 section: physics
 title: 学士論文
+search_title: "Analytic Thermal Bootstrap ― キム・イホンのPOSTECH学士論文"
 series: THESIS
 type: NOTE
 date: '2026-01-09'

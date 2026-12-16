@@ -4,6 +4,7 @@ article: true
 lang: en
 section: nichijou
 title: A Defense of mono
+search_title: "A Defense of mono — Slice-of-Life Anime as Documentary"
 series: TVA Criticism
 type: CRITICISM
 date: '2025-07-17'
@@ -14,7 +15,7 @@ parent_permalink: /en/nichijou/
 permalink: /en/nichijou/mono/
 ---
 
-The original text is in Korean, and this translation was produced by ChatGPT.
+<span data-nosnippet="">The original text is in Korean, and this translation was produced by ChatGPT.</span>
 
 https://youtu.be/OssMWb7KIO8
 
@@ -94,7 +95,7 @@ Thus photography, video, and documentary contain fictional stories to some exten
 
 “The construction work was beyond anything they could have imagined.” The narrator of the in-universe documentary 《Project WY: Kurobe Dam ∼The Men’s Challenge∼》 says this over images of men struggling hard. It follows a scene of the men talking, their faces impassive. The connection makes the narration seem to describe what the men themselves imagined. In other words, even this short documentary uses free indirect discourse. An crying while looking at a concrete transport bucket, Sakurako thinking of the men while watching hikers walk over the dam, Haruno unable to take even one spoonful of the dam curry she had looked forward to. The past of the dam “drawn” by the documentary’s free indirect discourse changed the protagonists’ attitudes. 《mono》 as documentary itself acknowledges documentary’s power. 《Project WY》 is therefore a truthful documentary. Meanwhile, it seems clear that all of this was impossible through the Street View of episode 3. In this sense, Street View that has merely been “shot” without any consideration is usually “only” a restriction of reality, while documentary restricts reality while often bringing something new with it. Let me repeat: 《mono》 is a documentary.
 
-![](/assets/files/mono/mono1.png)
+![Three pairs of indoor shoes by the darkened cinephoto clubroom in episode 12 of mono](/assets/files/mono/mono1.png){: width="850" height="477" loading="lazy"}
 
 *《mono》, episode 12.*
 
@@ -103,13 +104,13 @@ The camera of 《mono》 is ambivalent. Four pairs of indoor shoes placed in the
 ## 《mono》 as Cinephoto
 What pierces through that cinephoto and exposes fiction is Sakurako’s contradictory description of Tajima-san. There is something like that in 《mono》 as documentary as well. It is sakuga.
 
-![](/assets/files/mono/mono2.gif)
+![A child takes a snack in the background as the cinephoto club talks in Haruno’s candy shop in mono episode 3](/assets/files/mono/mono2.gif){: width="1280" height="720" loading="lazy"}
 
 *《mono》, episode 3.*
 
 One medium through which 《mono》 conveys its documentary truthfulness is sakuga. For example: in two consecutive shots of episode 3, a mischievous child stealing sweets, cutting across the space behind the protagonists as they discuss what to photograph in Haruno’s candy shop. The action camera overtaking its subject, An riding a skateboard, or showing the bushes and asphalt. The swaying trees passing behind Satsuki and the others as they film in 360 degrees while riding the panorama lift. The mirage in which the movements of the protagonists walking the Yamanashi shaved-ice pilgrimage route are reflected. These passages of animation recall the moments of truth that Wim Wenders found in Ozu’s films. Of course they do. The human eye is drawn to movement, and individual shots in anime contain little of it. These movements therefore become the protagonists of their shots. Their movement triggers memories of the periphery, of what lay outside the centre of our vision—for surely nothing could be as true as memories like these.
 
-![](/assets/files/mono/mono3.jpg){: .half}
+![An animator’s post and a key animation clip shared by the official mono account on X](/assets/files/mono/mono3.jpg){: .half width="1179" height="1788" loading="lazy"}
 
 *X, @mono_weekend.*
 

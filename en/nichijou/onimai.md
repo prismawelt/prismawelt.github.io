@@ -4,6 +4,8 @@ article: true
 lang: en
 section: nichijou
 title: "JC Becomes the Zeitgeist ~ A Reading and Critique of the TV Anime 『Onimai: I’m Now Your Sister!』 ~"
+search_title: "Onimai: I’m Now Your Sister! — JC Becomes the Zeitgeist"
+cover_image: /assets/files/onimai/onimai3.jpg
 series: TVA Criticism
 type: CRITICISM
 date: '2023-10-30'
@@ -14,7 +16,7 @@ parent_permalink: /en/nichijou/
 permalink: /en/nichijou/onimai/
 ---
 
-The original text is in Korean, and this translation was produced by ChatGPT.
+<span data-nosnippet="">The original text is in Korean, and this translation was produced by ChatGPT.</span>
 
 As the SF mecha and moe of 『Neon Genesis Evangelion』 once were, as the fighting bishōjo of 『Saikano』 once was, 『Onimai: I’m Now Your Sister!』 is the romantic dream of the “weebs” of our age. Yet any attempt to make sense of this hazy longing encounters questions with several dimensions. 『Onimai』 keeps oscillating among nichijou-kei, lolicon anime, and TSF, producing images that belong exclusively to none of them. It continually draws the viewer into participation. As the elements of these genres become entangled, the longing takes root of its own accord within the viewer. Following the protagonist Oyama Mahiro’s path of anti-growth, I want to uncover the spirits of the age concealed within the TV anime 『Onimai』.
 
@@ -26,7 +28,7 @@ In nichijou-kei manga and anime, eros is completely castrated despite the formal
 
 Yet in 『Onimai』, sexual desire is displayed without restraint, as is already apparent from the blatant close-ups in the opening and the depiction of water running over the school swimsuit. Moreover, the long bath scenes in episodes 2 and 8 may be called experiments at the limit of eroticism in TV anime. Bath scenes frequently appear even in nichijou-kei anime such as 『Hidamari Sketch』, but they have not shown this degree of insistence on friction between wet skin or on character animation in the bath[^2]. The bath scene in nichijou-kei is, on the surface, literally only the depiction of an “ordinary act of bathing,” and explicit eros does not appear. The wildly shaking, realist “sakuga-image” of 『Onimai』 revealed the eroticism of animation as such.
 
-![](/assets/files/onimai/onimai1.png){: .half}
+![Storyboard for Onimai episode 1 showing the position of a hand in the foreground relative to Mahiro](/assets/files/onimai/onimai1.png){: .half width="2174" height="2899" loading="lazy"}
 
 *A scene from the storyboard of 『Onimai』 episode 1. Mahiro’s nude-image is visually severed by the hand. The realistic animation in this shot carries the possibility of undoing that severance.*
 
@@ -39,7 +41,7 @@ As with 『Kodomo no Jikan』, the first bishōjo anime to depict loli eroticism
 
 By contrast, 『Onimai』 offers no excuse for depicting the naked body of a middle-school girl. The scene in which Mahiro and Mihari take off their tops, wash their hair, enter the bath, and get out is depicted only within the grammar of nichijou-kei, “whose contents one forgets after watching.” This meaninglessness is heightened still further in the overt eyecatches rendered through realistic character animation.
 
-![](/assets/files/onimai/onimai2.png){: .half}
+![Mahiro in the mid-episode eyecatch from Onimai episode 2](/assets/files/onimai/onimai2.png){: .half width="519" height="292" loading="lazy"}
 
 *The eyecatch of 『Onimai』 episode 2. It depicts Mahiro in a perverse outfit that does not appear in the main episode.*
 
@@ -58,9 +60,9 @@ Meanwhile, Mahiro’s course through the Big Brother Remodeling Project follows 
 
 In the final episode, during a hot-spring trip with everyone, the effects of the “medicine that turns one into a girl” suddenly wear off and Mahiro begins to return to his original form. To prevent a disaster, Mihari offers him an extra dose, but if he takes it, he will not be able to return to his original form again for some time. Faced with the choice between adult and child, Mahiro chooses for himself to remain a loli. At the same time, when Mahiro, addressed as a loli, smiles and runs into the arms of his friends, the adult hikikomori Mahiro, whom no one addresses, is thoroughly sublimated. In that close-up, when the light effect softly illuminating just above Mahiro and the delicate animation alternating between drawings held for three frames and for two romanticize the whole scene, the viewer’s vicarious experience of this sublimation erases even the viewer as hikikomori at that instant. On the snowfield, only children remain, laughing and playing.
 
-![](/assets/files/onimai/onimai3.jpg){: .half}
+![Close-up of Mahiro smiling during the snowball fight in Onimai episode 12](/assets/files/onimai/onimai3.jpg){: .half width="415" height="234" loading="lazy"}
 
-![](/assets/files/onimai/onimai4.jpg){: .half}
+![A wide shot of the snowball fight under lights among snow-covered trees in Onimai episode 12](/assets/files/onimai/onimai4.jpg){: .half width="415" height="234" loading="lazy"}
 
 *A scene from 『Onimai』 episode 12.*
 

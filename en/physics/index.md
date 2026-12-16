@@ -3,6 +3,7 @@ layout: archive
 lang: en
 section: physics
 title: PHYSICS
+search_title: "Physics and Undergraduate Thesis by Iheon Kim"
 collection_name: physics
 filter_types:
 - NOTE

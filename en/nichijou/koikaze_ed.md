@@ -4,6 +4,7 @@ article: true
 lang: en
 section: nichijou
 title: Toward an Ending That Cannot Be Skipped ~ A Critique of the Ending Animation of the TV Anime 『Koi Kaze』 ~
+search_title: "Koi Kaze — Toward an Ending That Cannot Be Skipped"
 series: TVA Criticism
 type: CRITICISM
 date: '2024-04-16'
@@ -14,7 +15,7 @@ parent_permalink: /en/nichijou/
 permalink: /en/nichijou/koikaze_ed/
 ---
 
-The original text is in Korean, and this translation was produced by ChatGPT.
+<span data-nosnippet="">The original text is in Korean, and this translation was produced by ChatGPT.</span>
 
 Japanese animation in the Reiwa era has become highly standardized in its structure. An episode without ninety-second opening and ending sequences, or without a main body divided into two parts, is now a rarity. Even departures from the pattern, such as omitting the opening or ending in some episodes, have become clichés of their own. The particular images that appear in these openings and endings, too, are commonly thought to be clichés. If one searches YouTube and the like for “anime opening clichés,” “アニメOPあるある,” or “anime openings be like,” one can easily find videos parodying such images. In other words, viewers of Japanese animation treat its openings/endings as “predictable,” as videos that can be skipped without consequence. Yet at the same time, the opening and ending of Japanese animation are clearly sites of experimentation in animation ― places where great animators gather. The free overlapping of several layers of entirely unrelated images, or rhythm drawn through the motion of geometric figures, that is, so-called abstract animation, finds its licence to exist only there, in that special position within the world of Japanese animation. That special position lies somewhere between animation and visual design, between an independent music video and an opening/ending subordinated to a series.  
 
@@ -67,7 +68,7 @@ Let us note that this operates in parallel upon the manga and the anime 『Koi K
 
 Yet 『Koi Kaze』 does not stop here. When Nanoka confesses her love to Koshiro, the ending animation of 『Koi Kaze』 changes: a short close-up is added, of one part of the sea where a sand spade drifts away, where the sandcastle made with that shovel has left scarcely a trace. Since the sandcastle and shovel are entirely new objects, we seem to be elsewhere along the sea, and thus this insertion looks somewhat random. Yet the sameness of the sea guaranteed by the connection between the two scenes, and the trace of the sandcastle shown in close-up in the added scene, indirectly present a small narrative. The three people in the ending, no, the four people ― the intimate relation between 『Koi Kaze』 and its ending demands that the figures in the ending be the protagonists of 『Koi Kaze』. One episode before the ending changes, Koshiro’s recollection reveals that the young Koshiro and Nanoka are in the ending. At the same time, the ending repeated steadily from the first episode in turn lends legitimacy to that flashback. Without presenting any marker in the ending, the change in 『Koi Kaze』 suggests who those figures are. ― had been playing together at the sea, making a sandcastle, and are now returning home as the sun sets. The sandcastle left behind collapses, washed away by the waves together with the shovel.
 
-![](/assets/files/koikaze_ed/koikaze_ed1.png){: .half}
+![A red toy rake in the surf at the end of Koi Kaze episode 9](/assets/files/koikaze_ed/koikaze_ed1.png){: .half width="433" height="289" loading="lazy"}
 
 *A frame from the final shot of the ending sequence used from episode 9 of 『Koi Kaze』 through the finale.*
 
@@ -77,13 +78,13 @@ In the next episode, Koshiro does not meet Nanoka, who left home early in the mo
 
 In the morning, Nanoka wakes alone. The ending begins entwined with Koshiro packing his belongings and opening the door, and with the sunlight streaming in. The ending begins with traces of a sandcastle different from the previous one. The sandcastle still retains a certain degree of form, and the sand spade is stuck in the sand. Still, the waves wash away the sandcastle. It appears closer to an intact sandcastle, but still is not a sandcastle. 『Koi Kaze』 continues subtly to connect confessions that failed to arrive and traces of sandcastles.
 
-![](/assets/files/koikaze_ed/koikaze_ed2.png){: .half}
+![A wave washes over the remains of a sandcastle beside the toy rake in Koi Kaze episode 10](/assets/files/koikaze_ed/koikaze_ed2.png){: .half width="433" height="289" loading="lazy"}
 
 *A frame from the final shot of the ending sequence used from episode 10 of 『Koi Kaze』 through the finale.*
 
 At the same time, this ending directly reveals the figures in the ending, whose identities had until now been kept from explicit view. The young Koshiro and his mother, and the father holding Nanoka. This revealed fact no longer seems very surprising, but on the other hand, something still remains unrevealed. Are the four truly together, especially the mother-Koshiro pair and the father-Nanoka pair? In the second shot of the ending, which shows three people walking together, they are still anonymous. Conversely, from the third to the sixth shot, though their identities are clear, they are not together. They are connected only by gazes. Rather, the ending places the divorced mother and father, and Koshiro and Nanoka, as opposed pairs.
 
-![](/assets/files/koikaze_ed/koikaze_ed3.png){: .half}
+![Four shots from the Koi Kaze ending show young Koshiro and his family looking toward one another](/assets/files/koikaze_ed/koikaze_ed3.png){: .half width="779" height="520" loading="lazy"}
 
 *Frames from the third through sixth shots of the ending used from episode 10 of 『Koi Kaze』 through the finale [^9].*
   

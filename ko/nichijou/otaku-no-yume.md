@@ -4,6 +4,7 @@ article: true
 lang: ko
 section: nichijou
 title: 오타쿠에게는 꾸고 싶은 꿈이 있다는 사실이 있다
+search_title: "오타쿠에게는 꾸고 싶은 꿈이 있다는 사실이 있다 — 애도와 2차 창작"
 series: 오타쿠를 말하기
 type: ESSAY
 date: '2024-12-07'

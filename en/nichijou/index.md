@@ -3,6 +3,7 @@ layout: archive
 lang: en
 section: nichijou
 title: NICHIJOU
+search_title: "Anime Criticism and Essays by Iheon Kim"
 collection_name: nichijou
 filter_types:
 - CRITICISM

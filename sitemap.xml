@@ -4,13 +4,17 @@ permalink: /sitemap.xml
 sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {% assign pages_for_sitemap = site.pages | sort: 'url' %}
 {% for entry in pages_for_sitemap %}
   {% if entry.lang and entry.canonical_url and entry.sitemap != false and entry.url != '/' %}
   <url>
     <loc>{{ entry.canonical_url | xml_escape }}</loc>
     {% if entry.last_modified_at %}<lastmod>{{ entry.last_modified_at }}</lastmod>{% endif %}
+    {% for image in entry.sitemap_images %}
+    <image:image><image:loc>{{ image | xml_escape }}</image:loc></image:image>
+    {% endfor %}
   </url>
   {% endif %}
 {% endfor %}
