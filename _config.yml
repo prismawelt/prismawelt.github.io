@@ -6,6 +6,7 @@ kramdown:
   input: GFM
 exclude:
   - README.md
+  - assets/files/cv.tex
   - scripts
   - tests
   - giscus.json

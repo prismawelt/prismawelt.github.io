@@ -1,0 +1,89 @@
+% Compile with pdfLaTeX.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.83in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=magenta]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\setlist[itemize]{leftmargin=1.25em,topsep=0pt,partopsep=0pt,parsep=0pt,itemsep=0.08em}
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{10.461pt}%
+  \hbox{\large\sffamily\bfseries\raisebox{0pt}[\height][0pt]{#1}}
+  \nobreak\vspace{4.2pt}\hrule
+  \nobreak\vspace{5.244pt}%
+}
+
+\newcommand{\cventry}[2]{%
+  \textbf{#1}\hfill\textit{#2}\par
+}
+
+\begin{document}
+
+{\centering
+  {\LARGE\sffamily Iheon Kim}\\[0.32em]
+  Department of Physics, POSTECH\\
+  Pohang 37673, Republic of Korea\\
+  \href{mailto:2heon2@postech.ac.kr}{2heon2@postech.ac.kr}\par
+}
+\vspace{4.116pt}
+
+\cvsection{Education}
+\cventry{POSTECH, Integrated M.S./Ph.D. in Physics}{2026--present}
+Advisor: Prof.\ Hee-Cheol Kim\par
+\vspace{2.178pt}
+\cventry{POSTECH, B.S. in Physics and Mathematics (double major)}{2021--2026}
+GPA: 3.87/4.3 (1st in Physics, 2021 intake)
+
+\cvsection{Research Interests}
+Resurgence, nonperturbative string theory, thermal bootstrap, supersymmetric
+quantum field theory, quantum gravity, quantum simulation of topological quantum
+field theories, quantum error correction, foundations of quantum information.
+
+\cvsection{Undergraduate Thesis}
+\cventry{\href{https://prismawelt.github.io/assets/files/bachelor_thesis/Analytic_Thermal_Bootstrap.pdf}%
+  {\textit{Analytic approaches to conformal field theory at finite temperature}}}{2026}
+Literature review, POSTECH.
+
+\cvsection{Awards and Honors}
+\begin{itemize}
+  \item \vphantom{(}Selected for the creativity track of the POSTECHIAN Fellowship, November 2026.
+  \item Second Place (Team), Student Challenge, Niels Bohr Quantum Summer School 2026.
+  \item Undergraduate Thesis Honorable Mention, POSTECH, 2026.
+  \item Graduated \textit{cum laude}, POSTECH, 2026.
+\end{itemize}
+
+\cvsection{Teaching Experience}
+\begin{itemize}
+  \item Teaching Assistant, \textit{Physics Lab.-Capstone Design I}, POSTECH, Fall 2026.
+  \item Teaching Assistant, \textit{Mechanics}, POSTECH, Spring 2026.
+\end{itemize}
+
+\cvsection{Selected Schools and Workshops}
+\begin{itemize}
+  \item Niels Bohr Quantum Summer School 2026, SDU.
+  \item Mathematics of Fields and Strings 2026, IBS.
+  \item Summer Institute for Theoretical Physics 2026, KIAS.
+  \item Third IBS CTPU--CGA Winter Camp 2026, IBS.
+  \item SNU--APCTP Winter School on Fundamental Physics 2026, SNU.
+  \item Aspects of Supersymmetric Quantum Field Theory 2026, KAIST.
+\end{itemize}
+
+\cvsection{Selected Coursework}
+\textbf{Physics:} Quantum Field Theory; Theory of Relativity;
+Introduction to Quantum Algorithm.\par
+\textbf{Mathematics:} Introduction to Group Representations; Introduction to
+Geometric Topology; Algebraic Topology I; Riemannian Geometry; Complex Manifolds.
+
+\cvsection{Languages}
+Korean; English (POSTECH English Certification Program); Japanese (JLPT N1, 140/180).
+
+\end{document}
