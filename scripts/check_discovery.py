@@ -101,14 +101,17 @@ def check(site):
             assert page.meta.get("description"), path
             assert page.meta.get("og:url") == canonical, path
             assert page.meta.get("og:description") == page.meta["description"], path
-            assert page.title and page.meta.get("twitter:title") == page.title, path
+            assert page.title.endswith(" — prismawelt"), path
             directives = {value.strip().lower() for value in page.meta.get("robots", "").split(",")}
             assert not directives.intersection({"noindex", "none", "nosnippet", "max-snippet:0"}), path
             assert "max-image-preview:large" in page.meta.get("robots", ""), path
             assert len(page.schemas) == 1, path
             graph = page.schemas[0]["@graph"]
+            webpage, = (node for node in graph if node["@type"] in ("WebPage", "ProfilePage", "CollectionPage"))
+            assert webpage["name"] and page.meta.get("twitter:title") == webpage["name"], path
             entries = [entry for entry in graph if entry["@type"] in ("Article", "BlogPosting")]
             for entry in entries:
+                assert page.title == f"{entry['headline']} — prismawelt", path
                 assert page.toc_targets == ["#" + anchor for _, anchor in page.headings], path
                 assert entry["url"] == canonical and entry["inLanguage"] == lang
                 datetime.date.fromisoformat(entry["datePublished"])

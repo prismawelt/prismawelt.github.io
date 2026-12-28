@@ -124,11 +124,13 @@ module Prismawelt
       headline = page.data["title"]
       home = page.data["layout"] == "home"
       default_title = home || headline == "HOME" ? "Iheon Kim (김이헌)" : headline
-      title = page.data["search_title"] || "#{default_title} — prismawelt"
+      tab_title = "#{default_title} — prismawelt"
+      seo_title = page.data["search_title"] || tab_title
       modified = last_modified(page)
       page.data.merge!(
         "canonical_url" => canonical,
-        "seo_title" => title,
+        "tab_title" => tab_title,
+        "seo_title" => seo_title,
         "seo_description" => description,
         "seo_locale" => { "ko" => "ko_KR", "en" => "en_US", "ja" => "ja_JP" }.fetch(language),
         "seo_image" => cover && absolute(cover.fetch("src")),
@@ -152,7 +154,7 @@ module Prismawelt
       webpage = {
         "@type" => home ? "ProfilePage" : (page.data["layout"] == "archive" ? "CollectionPage" : "WebPage"),
         "@id" => canonical + "#webpage", "url" => canonical,
-        "name" => title, "description" => description, "inLanguage" => language,
+        "name" => seo_title, "description" => description, "inLanguage" => language,
         "isPartOf" => { "@id" => website["@id"] }
       }
       webpage["dateModified"] = modified if modified
