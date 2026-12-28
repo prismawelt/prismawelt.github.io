@@ -7,7 +7,7 @@ title: "偽百合の美しさ＝愛について、上伊那ぼたんのプンク
 description: "日常系の読者はなぜ「あの子になりたい」と思うのか。『けいおん！』と『ゆるキャン△』を経て、ぼたんといぶきが互いの耳にピアスの穴をあける場面に偽百合の美しさを読む。"
 series: TVA批評
 type: CRITICISM
-date: '2026-11-28'
+date: '2026-12-12'
 lang_ko: /ko/nichijou/aesthetics-of-nise-yuri/
 lang_en: /en/nichijou/aesthetics-of-nise-yuri/
 lang_ja: /ja/nichijou/aesthetics-of-nise-yuri/

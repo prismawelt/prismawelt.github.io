@@ -7,7 +7,7 @@ title: "On the Beauty=Love of Fake Yuri, the Punctum of Botan Kamiina"
 description: "Why do we want to be the girl on screen? The scene in which Botan and Ibuki pierce each other’s ears offers a way to read the beauty of fake yuri."
 series: TVA Criticism
 type: CRITICISM
-date: '2026-11-28'
+date: '2026-12-12'
 lang_ko: /ko/nichijou/aesthetics-of-nise-yuri/
 lang_en: /en/nichijou/aesthetics-of-nise-yuri/
 lang_ja: /ja/nichijou/aesthetics-of-nise-yuri/

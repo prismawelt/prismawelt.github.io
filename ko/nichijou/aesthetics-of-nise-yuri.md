@@ -7,7 +7,7 @@ title: "가짜 백합의 아름다움=사랑에 관하여, 카미이나 보탄�
 description: "일상계의 독자는 왜 ‘저 아이가 되고 싶다’고 느낄까. 《케이온!》과 《유루캠△》을 거쳐 《카미이나 보탄》의 두 사람이 서로의 귀를 뚫는 장면에서 가짜 백합의 아름다움을 읽는다."
 series: TVA 비평
 type: CRITICISM
-date: '2026-11-28'
+date: '2026-12-12'
 lang_ko: /ko/nichijou/aesthetics-of-nise-yuri/
 lang_en: /en/nichijou/aesthetics-of-nise-yuri/
 lang_ja: /ja/nichijou/aesthetics-of-nise-yuri/
